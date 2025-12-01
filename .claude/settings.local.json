@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(./gradlew assembleDebug:*)",
+      "Bash(./gradlew clean assembleDebug:*)",
+      "Bash(\"$HOME/AppData/Local/Android/Sdk/platform-tools/adb.exe\" devices)",
+      "Bash(\"$HOME/AppData/Local/Android/Sdk/platform-tools/adb.exe\" kill-server)",
+      "Bash(\"$HOME/AppData/Local/Android/Sdk/platform-tools/adb.exe\" start-server)",
+      "Bash(\"$HOME/AppData/Local/Android/Sdk/platform-tools/adb.exe\":*)",
+      "Bash(\"$HOME/AppData/Local/Android/Sdk/platform-tools/adb.exe\" reconnect emulator-5554)",
+      "Bash(\"$HOME/AppData/Local/Android/Sdk/platform-tools/adb.exe\" reconnect offline)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
